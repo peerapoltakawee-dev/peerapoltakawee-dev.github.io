@@ -1,0 +1,13 @@
+{
+    "version":  "1.3.1",
+    "buildTime":  "2026-12-26T16:51:01Z",
+    "updateTitle":  "DroneCrop Pro v1.3.1 - รองรับ Gemini 2.5 Flash AI ครบวงจร!",
+    "bundleUrl":  "https://peerapoltakawee-dev.github.io/ota-bundle.zip",
+    "notes":  [
+                  "อัปเกรดสแกนฉลากยาเป็น Gemini 2.5 Flash (สลับ 2.0 Flash อัตโนมัติ)",
+                  "แก้บั๊กการซิงค์ API Key ระหว่างหน้าตั้งค่ากับตัวสแกนยา",
+                  "เพิ่มปุ่มทดสอบการเชื่อมต่อ AI และลิงก์ขอ Key ฟรีในหน้าตั้งค่า",
+                  "รองรับการเก็บ API Key ปลอดภัยบนเซิร์ฟเวอร์ Oracle Cloud"
+              ],
+    "forceUpdate":  false
+}
