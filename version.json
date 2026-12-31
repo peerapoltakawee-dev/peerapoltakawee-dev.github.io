@@ -1,13 +1,11 @@
 {
-  "version": "1.4.6",
-  "buildTime": "2026-12-31T17:05:28Z",
-  "updateTitle": "DroneCrop Pro v1.4.6 พร้อมอัปเดต!",
+  "version": "1.4.7",
+  "buildTime": "2026-12-31T18:12:47Z",
+  "updateTitle": "DroneCrop Pro v1.4.7 พร้อมอัปเดต!",
   "bundleUrl": "https://peerapoltakawee-dev.github.io/ota-bundle.zip",
   "notes": [
-    "ใช้บน iPhone ได้แล้วผ่าน Safari — เพิ่มเข้า Home Screen แล้วเปิดเต็มจอเหมือนแอปจริง",
-    "แก้ความสูงหน้าจอให้ตามจริงบน iOS เดิมส่วนล่างของฟอร์มถูกแถบ URL บัง",
-    "ไอคอนบนหน้าโฮม iPhone เต็มกรอบ ชัดเจน (apple-touch-icon 180px)",
-    "ปุ่มส่งออกไฟล์ใช้ระบบ Share ของ iPhone เพราะแบบเดิมกดแล้วเงียบไม่บันทึก"
+    "แก้ปุ่มเปิดลิงก์ HTTPS ในหน้าเลือกแปลง ที่ชี้ไปที่ tunnel เก่าซึ่งตายไปแล้ว ให้ไป URL ถาวรของแอป",
+    "ใช้บน iPhone ผ่าน Safari ได้แล้ว (เพิ่มไปยังหน้าจอโฮม เปิดเต็มจอ)"
   ],
   "forceUpdate": false
 }
