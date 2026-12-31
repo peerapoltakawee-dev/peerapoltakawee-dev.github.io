@@ -1,11 +1,13 @@
 {
-  "version": "1.4.5",
-  "buildTime": "2026-12-30T16:15:19Z",
-  "updateTitle": "DroneCrop Pro v1.4.5 พร้อมอัปเดต!",
+  "version": "1.4.6",
+  "buildTime": "2026-12-31T17:05:28Z",
+  "updateTitle": "DroneCrop Pro v1.4.6 พร้อมอัปเดต!",
   "bundleUrl": "https://peerapoltakawee-dev.github.io/ota-bundle.zip",
   "notes": [
-    "เพิ่มไอคอนแอปจริงเป็นโดรนสีเขียว ตรงกับแบรนด์ในแอป (เดิมเป็นโลโก้ตัวอักษรคนละตัว)",
-    "เพิ่มไอคอน PWA ขนาด 192 และ 512 แบบ PNG พร้อม maskable ถูกต้องตามมาตรฐาน"
+    "ใช้บน iPhone ได้แล้วผ่าน Safari — เพิ่มเข้า Home Screen แล้วเปิดเต็มจอเหมือนแอปจริง",
+    "แก้ความสูงหน้าจอให้ตามจริงบน iOS เดิมส่วนล่างของฟอร์มถูกแถบ URL บัง",
+    "ไอคอนบนหน้าโฮม iPhone เต็มกรอบ ชัดเจน (apple-touch-icon 180px)",
+    "ปุ่มส่งออกไฟล์ใช้ระบบ Share ของ iPhone เพราะแบบเดิมกดแล้วเงียบไม่บันทึก"
   ],
   "forceUpdate": false
 }
